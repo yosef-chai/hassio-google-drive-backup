@@ -1,22 +1,23 @@
 {
-  "name": "Home Assistant Google Drive Backup",
-  "version": "0.112.1",
-  "slug": "hassio_google_drive_backup",
-  "description": "Automatically manage backups between Home Assistant and Google Drive",
+  "name": "Google Drive Backup (עברית)",
+  "version": "0.112.1-he",
+  "slug": "hassio_google_drive_backup_he",
+  "description": "ניהול אוטומטי של גיבויים בין Home Assistant ל-Google Drive (גרסה עברית, build מקומי)",
   "arch": ["armhf", "armv7", "aarch64", "amd64", "i386"],
-  "url": "https://github.com/sabeechen/hassio-google-drive-backup",
+  "url": "https://github.com/yosef-chai/hassio-google-drive-backup",
   "homeassistant_api": true,
   "hassio_api": true,
   "hassio_role": "admin",
   "auth_api": true,
   "ingress": true,
   "panel_icon": "mdi:cloud",
-  "panel_title": "Backups",
+  "panel_title": "גיבויים",
   "map": ["ssl", "backup:rw", "config"],
   "options": {
     "max_backups_in_ha": 4,
     "max_backups_in_google_drive": 4,
-    "days_between_backups": 3
+    "days_between_backups": 3,
+    "language": "he"
   },
   "schema": {
     "max_backups_in_ha": "int(0,)?",
@@ -110,6 +111,5 @@
   },
   "ports_description": {
     "1627/tcp": "Direct access to the add-on without ingress.  Must be enabled in the settings, see 'expose_extra_server'."
-  },
-  "image": "ghcr.io/sabeechen/hassio-google-drive-backup-{arch}"
+  }
 }

@@ -1,5 +1,5 @@
 {
-    "name": "Home Assistant Google Drive Backup Repository",
-    "url": "https://github.com/sabeechen/hassio-google-drive-backup",
-    "maintainer": "Stephen Beechen <stephen@beechens.com>"
+    "name": "Google Drive Backup – גרסה עברית (Hebrew build)",
+    "url": "https://github.com/yosef-chai/hassio-google-drive-backup",
+    "maintainer": "Stephen Beechen <stephen@beechens.com> (Hebrew localization fork)"
 }
